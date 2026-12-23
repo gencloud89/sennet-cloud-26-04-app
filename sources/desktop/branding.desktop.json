@@ -1,0 +1,8 @@
+{
+  "app_name": "SENNET Cloud 26.04",
+  "slug": "sennet-cloud-26-04",
+  "panel_url": "http://127.0.0.1:6379/",
+  "remote_config_url": "https://buildapp.htd892.com/remote-config/sennet-cloud-26-04.json",
+  "logo_filename": "sennet-cloud-26-04.png",
+  "note": "Đây là file metadata của bản sao, được dashboard tạo ra để theo dõi branding."
+}
